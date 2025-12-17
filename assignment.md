@@ -4,6 +4,8 @@
 **Role:** Product Management Trainee  
 **Submission For:** AccuKnox  
 
+### 🎥 [Click Here to Watch the Video Walkthrough](https://drive.google.com/file/d/1QpwG7K2R0gTobVXS504DLsDWGdy_76XA/view?usp=sharing)
+*(Duration: 3 mins)*
 ---
 
 ## 1. Problem Statement & User Persona
